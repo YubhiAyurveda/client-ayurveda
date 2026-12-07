@@ -349,7 +349,7 @@ export const allProducts: ShopProduct[] = [
     slug: 'yubhi-ayurveda-romashuddhi-powder',
     title: 'Yubhi Ayurveda Romashuddhi Powder',
     desc: 'Handcrafted Ayurvedic Romashuddhi Powder by Dr. Nisha Thakran. A traditional skincare product from Yubhi Ayurveda. Refer to the product packaging or consult the manufacturer for ingredients, directions for use and suitability.',
-    price: '₹',
+    price: '₹2,500',
     img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300203/43.png',
     images: [
       'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300203/43.png'
