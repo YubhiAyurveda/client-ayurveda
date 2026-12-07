@@ -142,7 +142,7 @@ export const allProducts: ShopProduct[] = [
     slug: 'glow-oxygluta-rice-water-combo-kit',
     title: 'Glow Oxygluta Rice Water Combo Kit',
     desc: 'Rice water skincare combo featuring face wash, face cream, face serum and a facial sheet mask.',
-    price: '₹',
+    price: '₹2500',
     img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300191/14.jpg',
     images: ['https://res.cloudinary.com/g4d4xft3/image/upload/v1796300191/14.jpg'],
     category: 'Skincare Kits',
@@ -198,7 +198,7 @@ export const allProducts: ShopProduct[] = [
     slug: 'glow-oxygluta-anti-aging-combo-kit',
     title: 'Glow Oxygluta Anti-Aging Combo Kit',
     desc: 'A multi-product skincare set featuring marine collagen powder, collagen peptide face serum, Botox cream and a collagen peptide facial sheet mask.',
-    price: '₹',
+    price: '₹4000',
     img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300193/19.jpg',
     images: ['https://res.cloudinary.com/g4d4xft3/image/upload/v1796300193/19.jpg'],
     category: 'Skincare Kits',
@@ -233,7 +233,7 @@ export const allProducts: ShopProduct[] = [
     slug: 'glow-oxygluta-anti-hairfall-hair-growth-kit',
     title: 'Glow Oxygluta Anti-Hairfall & Hair Growth Kit',
     desc: 'A multi-product hair care kit featuring hair serum, hair growth tablets, hair nourishing cream, bioferment complex shampoo and conditioner.',
-    price: '₹',
+    price: '₹5,000',
     img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300194/23.jpg',
     images: ['https://res.cloudinary.com/g4d4xft3/image/upload/v1796300194/23.jpg'],
     category: 'Hair Care Kits',
@@ -255,7 +255,7 @@ export const allProducts: ShopProduct[] = [
     slug: 'glow-oxygluta-pigmentation-combo-kit',
     title: 'Glow Oxygluta Pigmentation Combo Kit',
     desc: 'A comprehensive skincare kit featuring effervescent tablets, advanced cream, advanced serum, glutathione vitamin C sheet mask, milky sunscreen and foaming facewash.',
-    price: '₹',
+    price: '₹5,500',
     img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300195/25.jpg',
     images: ['https://res.cloudinary.com/g4d4xft3/image/upload/v1796300195/25.jpg'],
     category: 'Skincare Kits',
@@ -329,7 +329,7 @@ export const allProducts: ShopProduct[] = [
     slug: 'day-fairness-cream',
     title: 'Day Fairness Cream',
     desc: 'Day cream formulated with kojic acid, arbutin, vitamin C, aloe vera, glycerin, vitamin E, green tea extract, licorice extract, mulberry extract, Indian kino and sandalwood. Designed for skin pigmentation and the appearance of dark spots.',
-    price: '₹',
+    price: '₹1,685',
     img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300202/41.png',
     images: ['https://res.cloudinary.com/g4d4xft3/image/upload/v1796300202/41.png'],
     category: 'Face Cream',
@@ -339,7 +339,7 @@ export const allProducts: ShopProduct[] = [
     slug: 'day-fairness-magic-night-cream-combo',
     title: 'Day Fairness Cream + Magic Night Cream Combo',
     desc: 'Complete day and night skincare combo for pigmentation and dark spots. The Day Fairness Cream contains kojic acid, arbutin, vitamin C, aloe vera and botanical extracts. The Magic Night Cream contains aloe vera, coconut oil, shea butter, green tea extract, rosehip oil and lavender oil.',
-    price: '₹',
+    price: '₹2,100',
     img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300203/44.png',
     images: ['https://res.cloudinary.com/g4d4xft3/image/upload/v1796300203/44.png'],
     category: 'Face Cream Combo',
@@ -358,22 +358,10 @@ export const allProducts: ShopProduct[] = [
   },
   {
     id: 'prod-040',
-    slug: 'yubhi-ayurveda-crown-silk-pro-advance-collagen-hair-mask',
-    title: 'Yubhi Ayurveda Crown Silk Pro Advance Collagen Hair Mask',
-    desc: 'Yubhi Ayurveda Crown Silk Pro Advance Collagen Hair Mask, featuring an Italian-inspired formulation. Designed as a hair care treatment. Refer to the product packaging for complete ingredients and directions for use.',
-    price: '₹',
-    img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300206/66.png',
-    images: [
-      'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300206/66.png', 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300202/47.jpg', 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300202/45.jpg', 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300203/48.jpg'
-    ],
-    category: 'Hair Care',
-  },
-  {
-    id: 'prod-040',
     slug: 'yubhi-ayurveda-detox-plus-herbal-powder',
     title: 'Yubhi Ayurveda Detox Plus Herbal Powder',
     desc: 'Yubhi Ayurveda Detox Plus is a handmade herbal powder marketed to support digestion and bowel regularity. Formulated with traditional herbal ingredients, including ajwain, amla, gulab phool, licorice and fennel. Manufactured by Dr. Nisha Thakran. Use only as directed by a qualified healthcare professional.',
-    price: '₹',
+    price: '₹850',
     img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300206/64.png',
     images: [
       'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300206/64.png', 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300203/53.jpg'
@@ -381,23 +369,11 @@ export const allProducts: ShopProduct[] = [
     category: 'Ayurvedic Wellness',
   },
   {
-    id: 'prod-041',
-    slug: 'yubhi-ayurveda-crown-silk-collagen-shampoo',
-    title: 'Yubhi Ayurveda Crown Silk Collagen Shampoo',
-    desc: 'Yubhi Ayurveda Crown Silk Pro Advance Collagen Sulphate-Free Shampoo is designed to gently cleanse the scalp while helping maintain hair softness, smoothness and shine. Enriched with glycerine and Centella Asiatica extract, this 200 ml shampoo is suitable for hair-care routines, including color-treated and chemically treated hair. Formulated in Italy.',
-    price: '₹',
-    img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300205/62.png',
-    images: [
-      'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300205/62.png', 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300203/50.jpg', 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300203/51.jpg', 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300204/60.jpg'
-    ],
-    category: 'Hair Care',
-  },
-  {
     id: 'prod-042',
     slug: 'yubhi-ayurveda-alkaline-mineral-drops',
     title: 'Yubhi Ayurveda Alkaline Mineral Drops',
     desc: 'Yubhi Ayurveda Alkaline Mineral Drops is a 30 ml plant-based mineral and antioxidant concentrate containing botanical extracts from barley, green tea, noni, pumpkin seed, grape, cucumber, apricot, alfalfa and dandelion. Enriched with calcium, magnesium and vitamins A, B1, B6 and C, this dietary supplement is marketed to support daily hydration and wellness.',
-    price: '₹1999',
+    price: '₹1,999',
     img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300207/55.png',
     images: [
       'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300207/55.png'
@@ -405,23 +381,11 @@ export const allProducts: ShopProduct[] = [
     category: 'Health & Wellness',
   },
   {
-    id: 'prod-043',
-    slug: 'yubhi-ayurveda-crown-silk-collagen-hair-serum',
-    title: 'Yubhi Ayurveda Crown Silk Collagen Hair Serum',
-    desc: 'Yubhi Ayurveda Crown Silk Pro Advance Collagen Hair Serum is designed to give hair a smooth, glossy and silky finish. Enriched with Vitamin E, coconut oil, macadamia oil and sunflower seed oil, this nourishing serum helps condition hair, improve softness and enhance shine. Its lightweight formula can be applied to damp hair from mid-lengths to ends for a sleek, salon-inspired finish.',
-    price: '₹',
-    img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796308576/68t.png',
-    images: [
-      'https://res.cloudinary.com/g4d4xft3/image/upload/v1796308576/68t.png'
-    ],
-    category: 'Hair Care',
-  },
-  {
     id: 'prod-044',
     slug: 'yubhi-ayurveda-3-in-1-golden-shampoo',
     title: 'Yubhi Ayurveda 3-in-1 Golden Shampoo',
     desc: 'Yubhi Ayurveda 3-in-1 Golden Shampoo is a complete hair-care solution formulated to cleanse, smooth and enhance hair shine. Enriched with keratin, argan oil, biotin and Ayurvedic herbs including amla, reetha, shikakai and bhringraj, it helps manage frizz, improve hair texture and care for dull, damaged-looking hair. Suitable for all hair types, this 500 ml shampoo is designed for regular hair-care routines.',
-    price: '₹',
+    price: '₹850',
     img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300207/67.png',
     images: [
       'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300207/67.png'
@@ -1277,6 +1241,18 @@ export const allProducts: ShopProduct[] = [
     ],
     category: 'Personal Care',
   },
+  {
+  id: 'prod-115',
+  slug: 'yubhi-ayurveda-crown-silk-collagen-hair-care-kit',
+  title: 'Yubhi Ayurveda Crown Silk Collagen Hair Care Kit',
+  desc: 'Yubhi Ayurveda Crown Silk Collagen Hair Care Kit is a premium hair care combo featuring three products: Pro Advance Collagen Sulphate Free Shampoo (200ml), Collagen Hair Mask and Collagen Hair Serum (50ml). Enriched with nourishing ingredients, the shampoo helps cleanse and nourish hair, the hair mask provides deep conditioning, and the serum helps smooth hair and reduce frizz. A complete hair care routine designed to nourish, strengthen and enhance the natural shine of your hair.',
+  price: '₹2,000',
+  img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796622607/138.png',
+  images: [
+    'https://res.cloudinary.com/g4d4xft3/image/upload/v1796622607/138.png'
+  ],
+  category: 'Personal Care',
+},
 ]
 
 export const slugify = (title: string) =>

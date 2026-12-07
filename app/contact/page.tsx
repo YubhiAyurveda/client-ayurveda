@@ -16,7 +16,7 @@ const CHANNELS = [
   { icon: 'ic:baseline-whatsapp', label: 'WhatsApp', value: '+91 83970 82020', href: 'https://wa.me/918397082020', note: 'Quickest for order updates' },
 ]
 
-const STORE = { city: 'Mumbai', name: 'Yubhi Ayurveda Store', addr: '24 Pali Hill Road, Bandra West, Mumbai 400050', hours: 'Mon – Sat, 11am – 8pm' }
+const STORE = { city: 'Badli, Jhajjar, Haryana', name: 'Yubhi Ayurveda Store', addr: 'Dr Nisha Pankaj Malik, Main Malik Colony, Near Bhagat Singh Chowk, Badli Jhajjar Haryana (124105)' }
 
 const FAQS = [
   { q: 'How do I track my order?', a: 'Open the Track Order page and enter the tracking ID from your confirmation email along with the email or phone number used at checkout. You will see the latest status of your order.' },
@@ -237,7 +237,6 @@ export default function ContactPage() {
               <span className="text-[11px] uppercase tracking-[0.18em] text-accent">{STORE.city}</span>
               <h3 className="font-serif-display mt-2 text-[24px] text-ink md:text-[28px]">{STORE.name}</h3>
               <p className="mt-3 flex gap-2 text-[14px] text-ink/75"><Icon icon="solar:map-point-linear" className="mt-0.5 size-4 shrink-0" />{STORE.addr}</p>
-              <p className="mt-2 flex gap-2 text-[14px] text-ink/75"><Icon icon="solar:clock-circle-linear" className="mt-0.5 size-4 shrink-0" />{STORE.hours}</p>
               <a
                 href={`https://maps.google.com/?q=${encodeURIComponent(STORE.addr)}`}
                 target="_blank"
@@ -247,13 +246,6 @@ export default function ContactPage() {
                 Get directions <Icon icon="solar:arrow-right-up-linear" className="size-4" />
               </a>
             </div>
-            <iframe
-              title={`Map of ${STORE.name}`}
-              src={`https://maps.google.com/maps?q=${encodeURIComponent(STORE.addr)}&z=15&output=embed`}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="h-[260px] w-full border-0 bg-cream-soft grayscale-[30%] md:h-full md:min-h-[300px]"
-            />
           </div>
         </section>
 
