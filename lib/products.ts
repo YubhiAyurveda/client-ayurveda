@@ -1222,7 +1222,7 @@ export const allProducts: ShopProduct[] = [
     slug: 'yubhi-ayurveda-pimple-care-kit',
     title: 'Yubhi Ayurveda Pimple Care Kit',
     desc: 'Yubhi Ayurveda Pimple Care Kit is a handmade skincare collection featuring four products: Pimple Soap, Pimple Cream, Pimple Facepack and Pimple Gel. This natural-inspired skincare kit is designed for a complete pimple-care routine, combining cleansing and skincare products in one convenient set.',
-    price: '₹',
+    price: '₹1,100',
     img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300227/136.png',
     images: [
       'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300227/136.png'
@@ -1234,7 +1234,7 @@ export const allProducts: ShopProduct[] = [
     slug: 'yubhi-ayurveda-kumkumadi-facial-kit',
     title: 'Yubhi Ayurveda Kumkumadi Facial Kit',
     desc: 'Yubhi Ayurveda Kumkumadi Facial Kit is a five-step Ayurvedic skincare routine enriched with Kumkumadi Tailam, saffron and Ayurvedic herbs. The kit includes Step 1 Cleanser, Step 2 Scrub, Step 3 Massage Cream, Step 4 Gel and Step 5 Face Pack. Designed to cleanse, exfoliate, nourish, hydrate and enhance the natural glow of the skin.',
-    price: '₹',
+    price: '₹1,500',
     img: 'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300228/137.png',
     images: [
       'https://res.cloudinary.com/g4d4xft3/image/upload/v1796300228/137.png'

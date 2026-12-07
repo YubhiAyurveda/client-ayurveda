@@ -267,11 +267,27 @@ function FAQ() {
 /* ---------------------------------- app ----------------------------------- */
 
 const isDerma = (t: string) => /oxygluta/i.test(t)
-const isHandmade = (t: string) => /powder|fairness cream/i.test(t)
+const isYubhiAyurveda = (t: string) => /yubhi ayurveda/i.test(t)
 
-const dermaProducts = allProducts.filter((p) => isDerma(p.title))
-const naturalProducts = allProducts.filter((p) => !isDerma(p.title) && !isHandmade(p.title))
-const handmadeProducts = allProducts.filter((p) => !isDerma(p.title) && isHandmade(p.title))
+const clinicalProductSlugs = ['glutathione-peel', 'sunscreen-gel-spf-50']
+const clinicalReplacedProductSlugs = ['glow-oxygluta-rice-water-facewash', 'glow-oxygluta-retinol-facewash']
+const clinicalFeaturedProducts = clinicalProductSlugs
+  .map((slug) => allProducts.find((p) => p.slug === slug))
+  .filter((p): p is (typeof allProducts)[number] => Boolean(p))
+const dermaProducts = [
+  ...clinicalFeaturedProducts,
+  ...allProducts.filter(
+    (p) =>
+      !clinicalProductSlugs.includes(p.slug) &&
+      !clinicalReplacedProductSlugs.includes(p.slug) &&
+      isDerma(p.title) &&
+      /face serum|facewash|face wash/i.test(p.title),
+  ),
+]
+const naturalProducts = allProducts.filter((p) => isYubhiAyurveda(p.title))
+const handmadeProducts = allProducts.filter((p) =>
+  ['yubhi-ayurveda-pimple-care-kit', 'yubhi-ayurveda-kumkumadi-facial-kit'].includes(p.slug),
+)
 
 function Eyebrow({ children, light }: { children: React.ReactNode; light?: boolean }) {
   return (
@@ -389,7 +405,7 @@ function HandmadeSection() {
           </div>
         </div>
         <div className="grid grid-cols-2 gap-4 md:gap-6">
-          {handmadeProducts.slice(0, 4).map((p, i) => (
+          {handmadeProducts.map((p, i) => (
             <div key={p.id} className={i % 2 === 1 ? 'md:mt-14' : ''}>
               <ProductCard p={p} />
             </div>
